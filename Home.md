@@ -4,10 +4,10 @@ Welcome to the IHIW_Management wiki!
 
 ## Put build artifact on aws s3
 * setup aws cli locally (first time only)
-** install aws cli (https://aws.amazon.com/cli/?nc1=h_ls)
+..* install aws cli (https://aws.amazon.com/cli/?nc1=h_ls)
 * run aws configure (user api keyand password must be known)
-** copy file to aws s3 bucket
-* aws s3 cp ihiw-management-1.0.2.jar s3://ihiw.management.build.artifacts/
+* copy file to aws s3 bucket
+..* aws s3 cp ihiw-management-1.0.2.jar s3://ihiw.management.build.artifacts/
 
 
 ## Run application on aws instance
