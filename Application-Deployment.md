@@ -1,3 +1,8 @@
+## Build application using Maven
+  - https://www.jhipster.tech/development/
+  - https://www.jhipster.tech/production/
+  - ./mvnw -Pprod clean package [verify]
+
 ## Put build artifact on aws s3
 * setup aws cli locally (first time only)
   - install aws cli (https://aws.amazon.com/cli/?nc1=h_ls)
