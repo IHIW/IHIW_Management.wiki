@@ -17,6 +17,6 @@
   - aws s3 cp s3://ihiw.management.build.artifacts/ihiw-management-1.0.2.jar .
 * start/stop ihiw app
   - run stop.sh
-  - adjust softlink to new build artifact (ln -s ihiw-management-1.0.2.jar ihiw-management-app)
+  - adjust softlink to new build artifact (ln -sf ihiw-management-1.0.2.jar ihiw-management-app)
   - run start.sh
   - [java -jar ihiw-management-app --spring.config.location=classpath:/config/application.yml,file:/home/ec2-user/application-prod.yml --spring.profiles.active=prod &
