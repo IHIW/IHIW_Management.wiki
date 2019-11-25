@@ -1,6 +1,6 @@
 ## Build application using Maven
-  - DEV:  https://www.jhipster.tech/development/
-  - PROD: https://www.jhipster.tech/production/
+  - DEV (local only):  https://www.jhipster.tech/development/
+  - STAGING/PROD (aws instances): https://www.jhipster.tech/production/
   - ./mvnw -Pprod clean package [verify]
 
 ## Put build artifact on aws s3
