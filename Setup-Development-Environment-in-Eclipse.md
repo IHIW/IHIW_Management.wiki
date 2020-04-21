@@ -51,3 +51,9 @@ It's possible and desirable to run the application in eclipse, since IntelliJ ha
 ```
 
 8) Apply and Run. Look for errors in the output, possibly "access denied" for Mysql / JDBC. You should find the app is running at http://localhost:8080/
+
+9) Load some sample data into your database (Database dump pending)
+
+9) Setup access to AWS S3 storage for file uploads (instructions pending)
+
+10) link to email server to send registration emails (instructions pending)
