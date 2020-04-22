@@ -52,7 +52,17 @@ It's possible and desirable to run the application in eclipse, since IntelliJ ha
 
 8) Apply and Run. Look for errors in the output, possibly "access denied" for Mysql / JDBC. You should find the app is running at http://localhost:8080/
 
-9) Load some sample data into your database (Database dump pending)
+9) Load some sample data into your database
+
+If you like, here is a database dump with a single project and a few users configured. Run this script on your mysql server:  (Database dump pending)
+
+Here are a few users you can login as (password = username):
+"admin"
+"dannydirector"
+"pennyprojectleader"
+"larrylabmember"
+
+
 
 9) Setup access to AWS S3 storage for file uploads (instructions pending)
 
