@@ -68,7 +68,7 @@ pennyprojectleader
 larrylabmember
 ```
 
-9) Setup access to AWS S3 storage for file uploads (instructions pending)
+9) Setup access to AWS S3 storage for file uploads.
 
 You need to generate a key pair, and use aws commandline to apply it to the system you're developing on. This allows your computer to access the S3 storage without constantly using usernames and passwords. -More info here=(https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html)
 
