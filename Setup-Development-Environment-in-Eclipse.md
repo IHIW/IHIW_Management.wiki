@@ -1,4 +1,7 @@
-It's possible and desirable to run the application in eclipse, since IntelliJ has limited support for Spring in the Community Edition. This worked with Eclipse 4.14.0 and Ubuntu 18.04. In addition to the instructions on Readme.md:
+It's possible and desirable to run the application in eclipse, since IntelliJ has limited support for Spring in the Community Edition. This worked with Eclipse 4.14.0 and Ubuntu 18.04. These instructions are a bit complicated, ask ben.matern@gmail.com if you would like any help, or to suggest improvements to this guide.
+
+
+In addition to the instructions on Readme.md:
 
 1) Install JDK 8. 
 
