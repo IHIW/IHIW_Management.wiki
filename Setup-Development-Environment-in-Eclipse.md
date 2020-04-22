@@ -57,17 +57,19 @@ It's possible and desirable to run the application in eclipse, since IntelliJ ha
 If you like, here is a database dump with a single project and a few users configured. Run this script on your mysql server:  (Database dump pending)
 
 Here are a few users you can login as (password = username):
-"admin"
-"dannydirector"
-"pennyprojectleader"
-"larrylabmember"
 
-
+```
+admin
+dannydirector
+pennyprojectleader
+larrylabmember
+```
 
 9) Setup access to AWS S3 storage for file uploads (instructions pending)
 
+You need to generate a key pair, and use aws commandline to apply it to the system you're developing on. This allows your computer to access the S3 storage without constantly using usernames and passwords. -More info here=(https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html)
 
-In your spring configuration file add this:
+Configure the website to see the correct S3 bucket. In your spring configuration file add this:
 ```
 aws:
   s3:
