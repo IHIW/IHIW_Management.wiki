@@ -56,4 +56,44 @@ It's possible and desirable to run the application in eclipse, since IntelliJ ha
 
 9) Setup access to AWS S3 storage for file uploads (instructions pending)
 
-10) link to email server to send registration emails (instructions pending)
+
+In your spring configuration file add this:
+```
+aws:
+  s3:
+    region: eu-central-1
+    timeout: 30000
+    bucket: bucket-name
+```
+
+10) Configure your email server to send registration emails. 
+
+[General instructions can be found here.](https://www.jhipster.tech/tips/011_tip_configuring_email_in_jhipster.html)  I recommend creating a fresh gmail account, and to add this mail configuration in your local spring configuration file, instead of application-dev.yml.
+
+Furthermore, emails for activating new labs are sent to a specific address (usually the workshop coordinators). You can configure the send-to address by adding this line to your config (note, this is outside of the "spring:" branch in your config, mail: is the root.
+```
+spring:
+  datasource:
+    username: workshopdbuser
+    password: password
+  profiles:
+    active: dev
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: SenderEmailAccount@gmail.com
+    password: senderpassword
+    protocol: smtp
+    tls: true
+    properties.mail.smtp:
+      auth: true
+      starttls.enable: true
+      ssl.trust: smtp.gmail.com
+mail:
+  activation-email: adminemailaddress@gmail.com
+```
+
+11) Use "npm start" to automatically watch for file changes. Node package manager can be run in a terminal window to watch your files and rebuild when they change. This is necessary to see changes to webpages in real time, without rebuilding the whole site.
+
+Potential Problem using Ubuntu:
+When running npm start, look for fatal errors related to "ENOSPC: System limit for number of file watchers reached" This indicates that your system does not have enough file watchers available. It can be fixed [as described here.](https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers#the-technical-details)
