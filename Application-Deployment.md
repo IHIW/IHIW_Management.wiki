@@ -13,7 +13,7 @@
 
 ## Run application on aws instance
 * access bastion instance via ssh
-  - `ssh -i [keyFile] ec2-user@aws.ihiws.org`
+  - `ssh -A -i [keyFile] ec2-user@aws.ihiws.org`
 * access ihiw app server instance [STAGING 10.0.1.60; PROD 10.0.2.73]
   - `ssh -A ec2-user@[server-IP]`
 * fetch build artifact from S3
