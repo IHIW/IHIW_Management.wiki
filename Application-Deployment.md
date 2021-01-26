@@ -10,10 +10,13 @@
 * copy file to aws s3 bucket
   - `aws s3 cp ihiw-management-1.0.2.jar s3://ihiw.management.build.artifacts/`
 
+## Add keys to keychain (directory with .pem keyfiles)
+* ssh-add -D
+* ssh-add -k *
 
 ## Run application on aws instance
 * access bastion instance via ssh
-  - `ssh -A -i [keyFile] ec2-user@aws.ihiws.org`
+  - `ssh -A ec2-user@aws.ihiws.org`
 * access ihiw app server instance [STAGING 10.0.1.60; PROD 10.0.2.73]
   - `ssh -A ec2-user@[server-IP]`
 * fetch build artifact from S3
