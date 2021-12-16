@@ -1,3 +1,7 @@
+## Up the version.
+  - Version is in pom.xml.
+  - Is it committed to the proper branch? Probably we're deploying the "develop" branch
+
 ## Build application using Maven
   - DEV (local only):  https://www.jhipster.tech/development/
   - STAGING/PROD (aws instances): https://www.jhipster.tech/production/
