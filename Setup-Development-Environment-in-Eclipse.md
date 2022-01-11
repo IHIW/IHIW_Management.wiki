@@ -2,10 +2,14 @@
 
 It's possible and desirable to run the application in eclipse, since IntelliJ has limited support for Spring in the Community Edition. This worked with Eclipse 4.14.0 and Ubuntu 18.04. Steps 1-9 are necessary, Steps 10-13 will be important for some tasks. These instructions are a bit complicated, ask ben.matern@gmail.com if you would like any help, or to suggest improvements to this guide.
 
+Note: It would be good to update all the packages (Jhipster,JDK,Node etc). at some point, be
+
 
 In addition to the instructions on Readme.md:
 
 ### 1) Install JDK 8. 
+
+We have seen that JDK version 13+ may cause issues, apparently JDK 8-12 are OK. 
 
 ```
     sudo apt-get install openjdk-8-jre-headless
