@@ -28,6 +28,8 @@ We have seen that JDK version 13+ may cause issues, apparently JDK 8-12 are OK.
     sudo apt-get install mysql-server
 ```
 
+Note: It is also possible to use a local MariaDB database. 
+
 ### 6) Login as Root, Create a database, and a MySQL user with permissions to access the database. Make up your own password and/or username.
 ```
     mysql -u root -p
